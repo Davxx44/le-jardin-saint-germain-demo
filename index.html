@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le Jardin Saint-Germain — Cuisine française · Paris 6e</title>
+<meta name="description" content="Le Jardin Saint-Germain, restaurant français d'inspiration franco-américaine au 9 rue de l'Éperon, Paris 6e, à deux pas du boulevard Saint-Germain. Privatisation, mariages et événements privés.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000&q=75&auto=format&fit=crop">
+<style>
+:root{--vert:#10241b;--vert2:#183326;--mousse:#6f8a5e;--laiton:#c9a45f;--creme:#f4eddc;--pierre:#e6dcc4;--encre:#1b1a14}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;font-weight:300;background:var(--vert);color:var(--creme);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1180px,90vw);margin:auto}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.eyebrow{font-size:.74rem;letter-spacing:.34em;text-transform:uppercase;color:var(--laiton);font-weight:400}
+/* nav */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.sc{background:rgba(16,36,27,.94);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(201,164,95,.25)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:78px}
+.logo{font-family:"Cormorant Garamond";font-size:1.55rem;font-weight:500;text-decoration:none;letter-spacing:.02em;line-height:1}
+.logo small{display:block;font-family:Jost;font-size:.58rem;letter-spacing:.38em;text-transform:uppercase;color:var(--laiton);margin-top:4px}
+nav{display:flex;gap:30px;align-items:center;font-size:.86rem;letter-spacing:.08em}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--laiton)}
+.lang{display:flex;border:1px solid rgba(201,164,95,.5);border-radius:99px;overflow:hidden;font-size:.72rem;letter-spacing:.12em}
+.lang button{background:none;border:0;color:var(--creme);padding:6px 12px;cursor:pointer;font:inherit}
+.lang button.on{background:var(--laiton);color:var(--vert)}
+.btn{display:inline-block;padding:14px 30px;border:1px solid var(--laiton);color:var(--creme);text-decoration:none;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:400;transition:.3s}
+.btn:hover{background:var(--laiton);color:var(--vert)}
+.btn.fill{background:var(--laiton);color:var(--vert)}.btn.fill:hover{background:var(--creme);border-color:var(--creme)}
+/* hero */
+.hero{min-height:100vh;padding:120px 0 70px;display:flex;align-items:center;position:relative;background:radial-gradient(900px 600px at 85% 40%,#1f4231 0,transparent 70%),var(--vert)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+.hero h1{font-family:"Cormorant Garamond";font-weight:400;font-size:clamp(3rem,6.4vw,6rem);line-height:.95;margin:18px 0 26px;letter-spacing:-.01em}
+.hero h1 em{display:block;white-space:nowrap;font-style:italic;color:var(--laiton);padding-left:.9em}
+.hero p.lead{max-width:470px;font-size:1.08rem;opacity:.9}
+.ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+.arch{position:relative;aspect-ratio:3/4.1;max-width:430px;margin-left:auto;width:100%}
+.arch::before{content:"";position:absolute;inset:-16px 16px 16px -16px;border:1px solid var(--laiton);border-radius:999px 999px 0 0}
+.arch img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:999px 999px 0 0}
+.leaf{position:absolute;right:-30px;bottom:-26px;width:120px;opacity:.85}
+.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:.66rem;letter-spacing:.4em;text-transform:uppercase;color:var(--laiton);opacity:.8}
+/* sections */
+section{padding:120px 0}
+h2{font-family:"Cormorant Garamond";font-weight:400;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.05;margin:12px 0 22px}
+h2 em{font-style:italic;color:var(--laiton)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story .imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.story .imgs div{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:2/3.1}
+.story .imgs div:nth-child(2){margin-top:50px}
+.story .imgs img{width:100%;height:100%;object-fit:cover}
+.story p{margin-bottom:16px;opacity:.88}
+.facts{display:flex;gap:34px;flex-wrap:wrap;margin-top:26px;padding-top:24px;border-top:1px solid rgba(201,164,95,.3)}
+.facts b{display:block;font-family:"Cormorant Garamond";font-size:1.7rem;font-weight:500;color:var(--laiton);line-height:1.1}
+.facts span{font-size:.8rem;letter-spacing:.08em;opacity:.8}
+/* carte */
+.carte{background:var(--creme);color:var(--encre);position:relative}
+.carte h2 em{color:#7b5f27}.carte .eyebrow{color:#7b5f27}
+.carte-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:20px;margin-bottom:50px}
+.carte-head p{max-width:360px;font-size:.92rem;opacity:.75}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:50px}
+.col h3{font-family:"Cormorant Garamond";font-style:italic;font-weight:500;font-size:2rem;color:#2c4a38;border-bottom:1px solid #2c4a38;padding-bottom:6px;margin-bottom:16px}
+.col li{list-style:none;display:flex;gap:10px;align-items:baseline;padding:9px 0;font-weight:400}
+.col li i{flex:1;border-bottom:1px dotted #8a7a55;transform:translateY(-4px);min-width:14px}
+.col li b{font-weight:500;font-family:"Cormorant Garamond";font-size:1.25rem;white-space:nowrap}
+.col li small{display:block;font-weight:300;font-size:.8rem;opacity:.65}
+.col .note{margin-top:14px;font-size:.84rem;font-style:italic;opacity:.75}
+.vin{margin-top:56px;padding:26px 30px;border:1px solid #2c4a38;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.vin .serif{font-size:1.5rem;font-style:italic;color:#2c4a38}
+.vin p{font-size:.92rem;opacity:.8;flex:1;min-width:240px}
+.approx{margin-top:28px;font-size:.78rem;opacity:.6}
+/* galerie */
+.gal{padding:0}
+.gal-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:260px}
+.gal-grid img{width:100%;height:100%;object-fit:cover;filter:saturate(.9)}
+.gal-grid img:first-child{grid-row:span 2}
+/* privat */
+.privat{background:var(--vert2)}
+.priv-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.priv-img{aspect-ratio:4/5;overflow:hidden;border-radius:999px 999px 0 0}
+.priv-img img{width:100%;height:100%;object-fit:cover}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 30px}
+.tags span{border:1px solid rgba(201,164,95,.5);padding:8px 18px;border-radius:99px;font-size:.86rem}
+/* infos */
+.infos-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.info h3{font-family:"Cormorant Garamond";font-weight:500;font-size:1.6rem;color:var(--laiton);margin:22px 0 6px;font-style:italic}
+.info h3:first-child{margin-top:0}
+.info table{border-collapse:collapse;width:100%;max-width:420px}
+.info td{padding:6px 0;border-bottom:1px solid rgba(244,237,220,.14);font-size:.95rem}.info td:last-child{text-align:right}
+.info a{color:var(--creme)}
+.map{min-height:380px;border:1px solid rgba(201,164,95,.4);padding:8px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;filter:grayscale(.6) contrast(1.05)}
+footer{padding:34px 0;border-top:1px solid rgba(201,164,95,.25);font-size:.8rem;opacity:.85}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mcta{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+ nav a{display:none}
+ .hero{padding-top:110px}.hero-grid,.story,.priv-grid,.infos-grid{grid-template-columns:1fr;gap:44px}
+ .arch{margin:0 auto;max-width:340px}.hero h1 em{padding-left:.4em}
+ section{padding:80px 0}.cols{grid-template-columns:1fr;gap:36px}
+ .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.gal-grid img:first-child{grid-row:auto;grid-column:span 2}
+ .priv-img{max-width:340px;margin:auto}.scroll{display:none}
+ .mcta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:var(--vert);border-top:1px solid var(--laiton)}
+ .mcta a{flex:1;text-align:center;padding:14px;text-decoration:none;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+ .mcta a+a{background:var(--laiton);color:var(--vert)}
+ footer{padding-bottom:84px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap">
+ <a class="logo" href="#top">Le Jardin<small>Saint-Germain</small></a>
+ <nav>
+  <a href="#histoire" data-fr="L'esprit du lieu" data-en="The place">L'esprit du lieu</a>
+  <a href="#carte" data-fr="La carte" data-en="The menu">La carte</a>
+  <a href="#privatisation" data-fr="Événements" data-en="Events">Événements</a>
+  <a href="#infos" data-fr="Venir" data-en="Visit">Venir</a>
+  <div class="lang" role="group" aria-label="Langue"><button class="on" data-l="fr">FR</button><button data-l="en">EN</button></div>
+ </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+ <div>
+  <div class="eyebrow" data-fr="Cuisine française · Paris 6e" data-en="French cuisine · Paris 6th">Cuisine française · Paris 6e</div>
+  <h1>Le Jardin<em>Saint-Germain</em></h1>
+  <p class="lead" data-fr="Un oasis culinaire dans une rue tranquille, à deux pas du boulevard Saint-Germain : une cuisine française aux accents franco-américains, entre poutres apparentes et murs de pierre." data-en="A culinary oasis on a quiet street steps from boulevard Saint-Germain: French cooking with a Franco-American touch, among exposed beams and stone walls.">Un oasis culinaire dans une rue tranquille, à deux pas du boulevard Saint-Germain : une cuisine française aux accents franco-américains, entre poutres apparentes et murs de pierre.</p>
+  <div class="ctas"><a class="btn fill" href="https://le-jardin-saint-germain.eatbu.com/?lang=fr" target="_blank" rel="noopener" data-fr="Réserver une table" data-en="Book a table">Réserver une table</a><a class="btn" href="#carte" data-fr="Découvrir la carte" data-en="See the menu">Découvrir la carte</a></div>
+ </div>
+ <div class="arch"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1000&q=75&auto=format&fit=crop" alt="Table dressée et assiette du chef">
+  <svg class="leaf" viewBox="0 0 100 100" fill="none" stroke="#c9a45f" stroke-width="1.2" aria-hidden="true"><path d="M10 90C20 40 55 15 92 10 88 50 60 85 10 90Z"/><path d="M10 90C35 60 55 40 85 17M40 62l14 2M52 50l16 0M30 74l10 6"/></svg>
+ </div>
+ <div class="scroll">Scroll</div>
+</div></section>
+
+<section id="histoire"><div class="wrap story">
+ <div class="imgs rv">
+  <div><img loading="lazy" src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=700&q=70&auto=format&fit=crop" alt="Tables dressées dans la salle"></div>
+  <div><img loading="lazy" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=70&auto=format&fit=crop" alt="Assiette dressée"></div>
+ </div>
+ <div class="rv">
+  <div class="eyebrow" data-fr="L'esprit du lieu" data-en="The place">L'esprit du lieu</div>
+  <h2 data-fr="Un jardin <em>caché</em> au cœur de Saint-Germain" data-en="A <em>hidden</em> garden in the heart of Saint-Germain">Un jardin <em>caché</em> au cœur de Saint-Germain</h2>
+  <p data-fr="Au 9 rue de l'Éperon, les fenêtres s'ouvrent sur un patio arboré. À l'intérieur, un bâtiment du XVIe siècle : poutres apparentes, murs de pierre et une atmosphère feutrée, loin de l'agitation du boulevard." data-en="At 9 rue de l'Éperon, the windows open onto a tree-lined courtyard. Inside, a 16th-century building: exposed beams, stone walls and a hushed atmosphere far from the bustle of the boulevard.">Au 9 rue de l'Éperon, les fenêtres s'ouvrent sur un patio arboré. À l'intérieur, un bâtiment du XVIe siècle : poutres apparentes, murs de pierre et une atmosphère feutrée, loin de l'agitation du boulevard.</p>
+  <p data-fr="En cuisine, un chef passé par un restaurant parisien de prestige signe une cuisine française généreuse, avec une touche franco-américaine : homard, foie gras, pièces de viande maturées, poissons du jour." data-en="In the kitchen, a chef who trained in a prestigious Parisian restaurant creates generous French cooking with a Franco-American touch: lobster, foie gras, aged cuts of meat, fish of the day.">En cuisine, un chef passé par un restaurant parisien de prestige signe une cuisine française généreuse, avec une touche franco-américaine : homard, foie gras, pièces de viande maturées, poissons du jour.</p>
+  <div class="facts"><div><b>XVIe</b><span data-fr="siècle, poutres &amp; pierre" data-en="century, beams &amp; stone">siècle, poutres &amp; pierre</span></div><div><b>FR · EN</b><span data-fr="accueil bilingue" data-en="bilingual welcome">accueil bilingue</span></div><div><b>6e</b><span data-fr="rue de l'Éperon" data-en="rue de l'Éperon">rue de l'Éperon</span></div></div>
+ </div>
+</div></section>
+
+<section class="carte" id="carte"><div class="wrap">
+ <div class="carte-head rv"><div><div class="eyebrow" data-fr="La carte" data-en="The menu">La carte</div><h2 data-fr="Cuisine <em>de saison</em>" data-en="Seasonal <em>cooking</em>">Cuisine <em>de saison</em></h2></div>
+  <p data-fr="Un aperçu de la carte. Elle évolue avec les saisons : les plats et prix ci-dessous sont indicatifs." data-en="A glimpse of the menu. It changes with the seasons: dishes and prices below are indicative.">Un aperçu de la carte. Elle évolue avec les saisons : les plats et prix ci-dessous sont indicatifs.</p></div>
+ <div class="cols rv">
+  <div class="col"><h3 data-fr="Pour commencer" data-en="To start">Pour commencer</h3><ul>
+   <li><span>Lobster roll</span><i></i><b>31</b></li>
+   <li><span>Foie gras de canard</span><i></i><b>26</b></li>
+   <li><span>Escargots</span><i></i><b>14</b></li>
+   <li><span>Noix de Saint-Jacques</span><i></i><b>17</b></li>
+   <li><span>Saumon fumé</span><i></i><b>13</b></li></ul>
+   <h3 style="margin-top:28px" data-fr="Soupe &amp; salade" data-en="Soup &amp; salad">Soupe &amp; salade</h3><ul>
+   <li><span>Velouté de potiron</span><i></i><b>14</b></li>
+   <li><span>Salade de champignons</span><i></i><b>19</b></li></ul></div>
+  <div class="col"><h3 data-fr="Les plats" data-en="Mains">Les plats</h3><ul>
+   <li><span data-fr="Poisson du jour" data-en="Fish of the day">Poisson du jour</span><i></i><b>26</b></li>
+   <li><span data-fr="Demi-homard grillé" data-en="Grilled half lobster">Demi-homard grillé</span><i></i><b>39</b></li>
+   <li><span>Confit de canard</span><i></i><b>26</b></li>
+   <li><span data-fr="Entrecôte maturée 250 g" data-en="Aged ribeye 250 g">Entrecôte maturée 250 g</span><i></i><b>35</b></li>
+   <li><span>Chateaubriand</span><i></i><b>41</b></li>
+   <li><span data-fr="Plat du jour <small>au déjeuner</small>" data-en="Dish of the day <small>at lunch</small>">Plat du jour <small>au déjeuner</small></span><i></i><b>21</b></li></ul></div>
+  <div class="col"><h3 data-fr="Les douceurs" data-en="Desserts">Les douceurs</h3><ul>
+   <li><span data-fr="Desserts maison" data-en="House desserts">Desserts maison</span><i></i><b>11 – 14</b></li></ul>
+   <p class="note" data-fr="Les desserts changent au fil des jours : demandez la suggestion du moment." data-en="Desserts change from day to day: ask for today's suggestion.">Les desserts changent au fil des jours : demandez la suggestion du moment.</p>
+   <div style="margin-top:26px;aspect-ratio:4/3;overflow:hidden"><img loading="lazy" style="width:100%;height:100%;object-fit:cover" src="https://images.unsplash.com/photo-1558030006-450675393462?w=700&q=70&auto=format&fit=crop" alt="Entrecôte tranchée"></div></div>
+ </div>
+ <div class="vin rv"><span class="serif" data-fr="Une carte des vins" data-en="A wine list">Une carte des vins</span><p data-fr="Des vins de belles maisons à accompagner les plats — par exemple un Margaux, second vin du Ch. Labégorce, autour de 105 €." data-en="Wines from fine houses to match the dishes — for example a Margaux, second wine of Ch. Labégorce, around €105.">Des vins de belles maisons à accompagner les plats — par exemple un Margaux, second vin du Ch. Labégorce, autour de 105 €.</p></div>
+ <p class="approx" data-fr="Prix en euros, d'après la carte en français consultée en décembre 2026 ; ils peuvent évoluer." data-en="Prices in euros, based on the French menu consulted in December 2026; they may change.">Prix en euros, d'après la carte en français consultée en décembre 2026 ; ils peuvent évoluer.</p>
+</div></section>
+
+<section class="gal"><div class="gal-grid">
+ <img loading="lazy" src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=1000&q=70&auto=format&fit=crop" alt="Terrasse dans une rue parisienne">
+ <img loading="lazy" src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=700&q=70&auto=format&fit=crop" alt="Plat de viande">
+ <img loading="lazy" src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=700&q=70&auto=format&fit=crop" alt="Verre de vin rouge">
+ <img loading="lazy" src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?w=700&q=70&auto=format&fit=crop" alt="Velouté de potiron">
+ <img loading="lazy" src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=700&q=70&auto=format&fit=crop" alt="Plats à partager">
+</div></section>
+
+<section class="privat" id="privatisation"><div class="wrap priv-grid">
+ <div class="priv-img rv"><img loading="lazy" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=70&auto=format&fit=crop" alt="Salle de restaurant élégante"></div>
+ <div class="rv">
+  <div class="eyebrow" data-fr="Privatisation &amp; événements" data-en="Private hire &amp; events">Privatisation &amp; événements</div>
+  <h2 data-fr="Vos <em>fêtes</em> dans le jardin" data-en="Your <em>celebrations</em> in the garden">Vos <em>fêtes</em> dans le jardin</h2>
+  <p data-fr="Le restaurant peut être privatisé pour vos anniversaires, repas de famille, réceptions d'entreprise et même vos mariages. Un cadre intime, une cuisine soignée, une équipe qui parle votre langue." data-en="The restaurant can be hired privately for birthdays, family meals, corporate receptions and even weddings. An intimate setting, careful cooking, a team that speaks your language.">Le restaurant peut être privatisé pour vos anniversaires, repas de famille, réceptions d'entreprise et même vos mariages. Un cadre intime, une cuisine soignée, une équipe qui parle votre langue.</p>
+  <div class="tags"><span data-fr="Anniversaires" data-en="Birthdays">Anniversaires</span><span data-fr="Mariages" data-en="Weddings">Mariages</span><span data-fr="Fêtes privées" data-en="Private parties">Fêtes privées</span><span data-fr="Événements" data-en="Events">Événements</span></div>
+  <a class="btn fill" href="mailto:jardinsaintgermain@gmail.com?subject=Privatisation" data-fr="Demander un devis" data-en="Request a quote">Demander un devis</a>
+ </div>
+</div></section>
+
+<section id="infos"><div class="wrap infos-grid">
+ <div class="info rv">
+  <div class="eyebrow" data-fr="Venir" data-en="Visit">Venir</div><h2 data-fr="À <em>table</em>" data-en="Come <em>dine</em>">À <em>table</em></h2>
+  <h3 data-fr="Adresse" data-en="Address">Adresse</h3><p>9 rue de l'Éperon<br>75006 Paris · <span data-fr="près du boulevard Saint-Germain" data-en="near boulevard Saint-Germain">près du boulevard Saint-Germain</span></p>
+  <h3 data-fr="Horaires" data-en="Opening hours">Horaires</h3>
+  <table>
+   <tr><td data-fr="Lundi – Mardi" data-en="Monday – Tuesday">Lundi – Mardi</td><td>18h – 23h</td></tr>
+   <tr><td data-fr="Mercredi – Samedi" data-en="Wednesday – Saturday">Mercredi – Samedi</td><td>12h – 15h · 18h – 23h</td></tr>
+   <tr><td data-fr="Dimanche" data-en="Sunday">Dimanche</td><td data-fr="nous consulter" data-en="please ask">nous consulter</td></tr>
+  </table>
+  <h3 data-fr="Réservation" data-en="Booking">Réservation</h3>
+  <p><a href="tel:+33699842270">+33 6 99 84 22 70</a><br><a href="mailto:jardinsaintgermain@gmail.com">jardinsaintgermain@gmail.com</a><br><a href="https://le-jardin-saint-germain.eatbu.com/?lang=fr" target="_blank" rel="noopener" data-fr="Réserver en ligne →" data-en="Book online →">Réserver en ligne →</a></p>
+  <p style="margin-top:16px;font-size:.84rem;opacity:.7" data-fr="Wifi · espace fumeurs · espèces, sans contact, Visa, Mastercard, Apple Pay" data-en="Wifi · smoking area · cash, contactless, Visa, Mastercard, Apple Pay">Wifi · espace fumeurs · espèces, sans contact, Visa, Mastercard, Apple Pay</p>
+  <p style="margin-top:10px"><a href="https://www.instagram.com/restaurantlejardinsaintgermain/" target="_blank" rel="noopener">Instagram</a></p>
+ </div>
+ <div class="map rv"><iframe loading="lazy" title="Plan" src="https://www.google.com/maps?q=9+rue+de+l'Éperon,+75006+Paris&output=embed"></iframe></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© Le Jardin Saint-Germain · 9 rue de l'Éperon, Paris 6e</span><span>Site de démonstration non officiel · Démo réalisée par <b>David Oliver</b></span></div></footer>
+<div class="mcta"><a href="tel:+33699842270" data-fr="Appeler" data-en="Call">Appeler</a><a href="https://le-jardin-saint-germain.eatbu.com/?lang=fr" target="_blank" rel="noopener" data-fr="Réserver" data-en="Book">Réserver</a></div>
+<script>
+const hd=document.getElementById('hd');const f=()=>hd.classList.toggle('sc',scrollY>30);f();addEventListener('scroll',f,{passive:true});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{const l=b.dataset.l;document.documentElement.lang=l;
+ document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));
+ document.querySelectorAll('[data-'+l+']').forEach(el=>el.innerHTML=el.getAttribute('data-'+l))});
+</script>
+</body>
+</html>
